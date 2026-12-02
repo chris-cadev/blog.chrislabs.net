@@ -2,14 +2,15 @@
 title: 'Moving Out Windows: Bitácora de mudanza a Omarchy'
 slug: moving-out-windows
 tags:
-  - linux
-  - omarchy
-  - windows
-  - mudanza
-  - productividad
+- linux
+- omarchy
+- windows
+- mudanza
+- productividad
 created: '2026-09-22'
 updated: '2026-09-22'
-description: Bitácora del proceso de migrar de Windows a Omarchy, una distribución de Arch Linux creada por DHH. Inventario, herramientas y lecciones del camino.
+description: Bitácora del proceso de migrar de Windows a Omarchy, una distribución
+  de Arch Linux creada por DHH. Inventario, herramientas y lecciones del camino.
 lang: es
 lang_group: moving-out-windows
 ---
@@ -24,7 +25,7 @@ La razón principal es la velocidad. PowerShell tarda un segundo en cargar, suen
 
 VS Code a veces carga lento, quizás por las 181 extensiones que tengo instaladas. Habrá que correr un análisis para ver cuáles uso de verdad y cuáles puedo quitar. Las integraciones con Docker podrían ser más sencillas. Y hay algo más profundo: siento que mi sistema operativo determina cómo me trackean los servicios digitales. Google, Instagram, Facebook, YouTube, Reddit, todos reciben datos que terminan sesgando lo que me muestran, empujándome hacia productos físicos que no necesito. Con Linux hay menos de eso. Me agrada la idea de ser menos consumidor y más creador.
 
-![](os-privacy-meme.jpg)
+![Meme de cuatro paneles sobre espionaje: Microsoft dice "Wait, I can explain!", Google "You spy through the whole OS?? I spy only the web", Apple "Your users know that you're spying?" y Linux "You guys are spying?](../assets/os-privacy-meme.jpg)
 
 Omarchy me llamó la atención porque es Arch sin el dolor de configuración inicial. DHH lo pensó para que funcione desde el primer arranque, pero sin esconder lo que hay debajo.
 
@@ -331,16 +332,12 @@ curl -sL https://gist.githubusercontent.com/chris-cadev/221a40407be24082b9275bb3
 
 ## Primeros pasos en Omarchy
 
-[PLACEHOLDER: documentar la instalación inicial de Omarchy]
-
-[PLACEHOLDER: captura de pantalla del primer arranque]
-
-[PLACEHOLDER: configuración inicial y primeras impresiones]
+Instalé Omarchy el 23 oct. El primer arranque quedó andando con los scripts de bootstrap: mise con las versiones, opencode con config y plugins, shell con ZSH más fzf y zoxide, llaves SSH y los stacks de docker. La primera impresión fue que el mapeo de komorebi y YASB a Hyprland y waybar sí tenía sentido en la práctica.
 
 ## Lecciones del camino
 
-[PLACEHOLDER: qué funcionó, qué fue más difícil de lo esperado, qué haría diferente]
+Lo que funcionó fue el inventario: saber qué tenía antes de mover nada hizo que el restore no fuera a ciegas. El mapeo sí sirvió de base, pero lo que faltaba lo completé con IA: me ayudó a cerrar huecos y en varios casos el sistema nuevo ya traía cómo hacer lo mismo de otra forma, hasta mejor. Eso alivianó bastante la transición. Una sorpresa: no necesité ShareX porque el sistema nuevo ya traía un manejador de screenshots muy bueno. Lo más difícil fue aceptar que algunas herramientas no tienen reemplazo uno a uno, pero varias se resolvieron solas así. Si lo hiciera de nuevo, correría los bootstrap en orden desde el primer día en vez de irlos probando sueltos. Y la lección más cara: respaldar todo lo que me quiero llevar. Lo que vivía dentro de WSL y no había subido a GitHub ni respaldado se perdió en la mudanza, varias cositas que hoy ni recuerdo qué eran.
 
 ---
 
-*Esta bitácora se actualiza conforme avance en el proceso. Si estás pensando en hacer una mudanza similar, estos posts te pueden servir como referencia.*
+Esta bitácora se cierra aquí. La historia sigue en [la bitácora de 40 días en Omarchy](<!-- LINK borrador 2026-12-02-1151-2 -->).
